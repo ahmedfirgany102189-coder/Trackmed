@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrackMed - Medical Records</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">♥</span>
+                <span>Track<span class="logo-color">Med</span></span>
+            </div>
+
+            <button class="notification-button" aria-label="Notifications">
+                ♧
+            </button>
+        </header>
+
+        <!-- Page Title -->
+        <section class="page-heading">
+            <h1>Medical Records</h1>
+            <p>Your health information in one place</p>
+        </section>
+
+<!-- Live Weather Section -->
+<section class="weather-card">
+
+    <div class="weather-header">
+        <h2>Local Weather</h2>
+        <span id="weather-location">Your location</span>
+    </div>
+
+    <div id="weather-content">
+        <p>Allow location access to see your local weather.</p>
+        <button id="weather-button">Get My Weather</button>
+    </div>
+
+    <p id="weather-status"></p>
+
+    <small class="weather-credit">
+        Weather data by
+        <a href="https://open-meteo.com/" target="_blank">
+            Open-Meteo
+        </a>
+    </small>
+
+</section>
+
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-button active" id="recordsTab">
+                Medical Records
+            </button>
+
+            <button class="tab-button" id="labTab">
+                Lab Results
+            </button>
+        </div>
+
+        <!-- Medical History -->
+        <main id="records-view">
+
+            <section class="medical-history">
+                <h2>Medical History</h2>
+
+                <button class="history-card" data-page="Visit History">
+                    <span>
+                        <strong>Visit History</strong>
+                        <small>Previous appointments and consultations</small>
+                    </span>
+                    <span class="arrow">›</span>
+                </button>
+
+                <button class="history-card" data-page="Lab Results">
+                    <span>
+                        <strong>Lab Results</strong>
+                        <small>View your previous and new test results</small>
+                    </span>
+                    <span class="arrow">›</span>
+                </button>
+
+                <button class="history-card" data-page="Prescriptions">
+                    <span>
+                        <strong>Prescriptions</strong>
+                        <small>View your prescribed medications</small>
+                    </span>
+                    <span class="arrow">›</span>
+                </button>
+
+                <button class="history-card" data-page="Medical Reports">
+                    <span>
+                        <strong>Medical Reports</strong>
+                        <small>Access your diagnoses and treatment reports</small>
+                    </span>
+                    <span class="arrow">›</span>
+                </button>
+
+            </section>
+
+            <!-- Document Management -->
+            <section class="document-management">
+
+                <h2>Document Management</h2>
+
+                <div class="document-buttons">
+                    <button class="document-button" id="viewButton">
+                        View
+                    </button>
+
+                    <button class="document-button" id="downloadButton">
+                        Download
+                    </button>
+
+                    <button class="document-button" id="shareButton">
+                        Share
+                    </button>
+
+                    <button class="document-button" id="printButton">
+                        Request Print
+                    </button>
+                </div>
+
+            </section>
+            <!-- Medical Document Preview -->
+<div id="documentPreview" class="document-preview" hidden>
+
+    <div class="preview-content">
+
+        <button id="closePreview" class="close-preview">
+            ✕
+        </button>
+
+        <h2>Medical Report</h2>
+        <p class="preview-subtitle">TrackMed — Patient Medical Record</p>
+
+        <hr>
+
+        <p><strong>Patient:</strong> Sarah Johnson</p>
+        <p><strong>Document:</strong> General Medical Report</p>
+        <p><strong>Date:</strong> 02 December 2026</p>
+
+        <hr>
+
+        <h3>Report Summary</h3>
+        <p>This is a demonstration medical report for the TrackMed application.</p>
+
+        <p><strong>Status:</strong> Completed</p>
+
+        <small>Sample document — not real patient information.</small>
+
+    </div>
+
+</div>
+
+            <!-- Notification -->
+            <section class="lab-notification">
+                <strong>New Lab Results Available</strong>
+                <p>Your results are automatically uploaded.</p>
+            </section>
+
+
+
+
+        </main>
+        <!-- Visit History View -->
+<section id="visit-history-view" hidden>
+    <button id="backToRecords" class="document-button">
+    ← Back to Medical Records
+</button>
+
+    <h2>Visit History</h2>
+    <p>Review your previous appointments and consultations.</p>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Dr. Ahmed Hassan</strong>
+            <p>Cardiology</p>
+            <small>25 November 2026</small>
+            <p>Reason: Routine heart check-up</p>
+            <small>Status: Completed</small>
+        </div>
+    </div>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Dr. Sarah Johnson</strong>
+            <p>General Medicine</p>
+            <small>12 November 2026</small>
+            <p>Reason: General health consultation</p>
+            <small>Status: Completed</small>
+        </div>
+    </div>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Dr. Michael Adams</strong>
+            <p>Dermatology</p>
+            <small>03 November 2026</small>
+            <p>Reason: Skin examination</p>
+            <small>Status: Completed</small>
+        </div>
+    </div>
+
+</section>
+<!-- Prescriptions View -->
+<section id="prescriptions-view" hidden>
+
+    <button id="backFromPrescriptions" class="document-button">
+        ← Back to Medical Records
+    </button>
+
+    <h2>My Prescriptions</h2>
+    <p>Review your prescribed medications.</p>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Amoxicillin</strong>
+            <p>500 mg</p>
+            <small>Frequency: Twice daily</small>
+            <p>Prescribed by: Dr. Ahmed Hassan</p>
+            <small>Date: 25 November 2026</small>
+        </div>
+    </div>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Vitamin D3</strong>
+            <p>1000 IU</p>
+            <small>Frequency: Once daily</small>
+            <p>Prescribed by: Dr. Sarah Johnson</p>
+            <small>Date: 12 November 2026</small>
+        </div>
+    </div>
+
+</section>
+<!-- Medical Reports View -->
+<section id="medical-reports-view" hidden>
+
+    <button id="backFromReports" class="document-button">
+        ← Back to Medical Records
+    </button>
+
+    <h2>My Medical Reports</h2>
+    <p>Access your diagnoses and treatment reports.</p>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>General Medical Report</strong>
+            <p>General Health Check-up</p>
+            <small>Date: 25 November 2026</small>
+            <p>Doctor: Dr. Ahmed Hassan</p>
+            <small>Status: Completed</small>
+        </div>
+    </div>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Dermatology Report</strong>
+            <p>Skin Examination</p>
+            <small>Date: 03 November 2026</small>
+            <p>Doctor: Dr. Michael Adams</p>
+            <small>Status: Completed</small>
+        </div>
+    </div>
+
+</section>
+        <section id="lab-results-view" class="lab-results-view" hidden>
+
+    <h2>My Lab Results</h2>
+
+    <p class="lab-description">
+        View your latest laboratory test results.
+    </p>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Complete Blood Count</strong>
+            <p>Blood Test</p>
+            <small>Sample result - 02 December 2026</small>
+        </div>
+        <span class="result-status">Available</span>
+    </div>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Blood Glucose</strong>
+            <p>Glucose Test</p>
+            <small>Sample result - 28 November 2026</small>
+        </div>
+        <span class="result-status">Available</span>
+    </div>
+
+    <div class="lab-result-card">
+        <div>
+            <strong>Vitamin D</strong>
+            <p>Vitamin Test</p>
+            <small>Sample result - 20 November 2026</small>
+        </div>
+        <span class="result-status">Available</span>
+    </div>
+
+</section>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-navigation">
+
+            <button class="nav-button" data-page="Home">
+                <span>⌂</span>
+                <small>Home</small>
+            </button>
+
+            <button class="nav-button" data-page="Appointments">
+                <span>▦</span>
+                <small>Appointments</small>
+            </button>
+
+            <button class="nav-button selected" data-page="Records">
+                <span>▤</span>
+                <small>Records</small>
+            </button>
+
+            <button class="nav-button" data-page="Profile">
+                <span>♙</span>
+                <small>Profile</small>
+            </button>
+
+        </nav>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

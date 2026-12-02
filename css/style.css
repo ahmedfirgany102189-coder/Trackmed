@@ -1,0 +1,467 @@
+
+/* General page settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f8;
+    color: #183b4a;
+}
+
+/* Main application container */
+
+.app-container {
+    width: 100%;
+    max-width: 402px;
+    min-height: 874px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 16px;
+    position: relative;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #07566b;
+}
+
+.logo-icon {
+    color: #1199a5;
+    font-size: 30px;
+}
+
+.logo-color {
+    color: #1199a5;
+}
+
+.notification-button {
+    border: none;
+    background: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* Page heading */
+
+.page-heading h1 {
+    font-size: 21px;
+    margin-bottom: 4px;
+    color: #183b4a;
+}
+
+.page-heading p {
+    font-size: 12px;
+    color: #718596;
+    margin-top: 0;
+}
+
+/* Tabs */
+
+.tabs {
+    display: flex;
+    background-color: #e9f2f4;
+    border-radius: 10px;
+    margin: 16px 0;
+    overflow: hidden;
+}
+
+.tab-button {
+    width: 50%;
+    padding: 12px 5px;
+    border: none;
+    background-color: transparent;
+    color: #64818b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tab-button.active {
+    background-color: #1095a0;
+    color: white;
+}
+
+/* Medical History */
+
+.medical-history h2 {
+    font-size: 16px;
+    color: #183b4a;
+    margin-bottom: 14px;
+}
+
+.history-card {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 9px;
+    border: 1px solid #dcebef;
+    border-radius: 12px;
+    background-color: white;
+    text-align: left;
+    color: #345464;
+    cursor: pointer;
+}
+
+.history-card strong {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.history-card small {
+    display: block;
+    font-size: 10px;
+    color: #8295a2;
+}
+
+.arrow {
+    font-size: 23px;
+    font-weight: bold;
+    color: #0799a6;
+}
+
+/* Document Management */
+
+.document-management {
+    margin-top: 24px;
+}
+
+.document-management h2 {
+    font-size: 20px;
+    margin-bottom: 14px;
+    color: #183b4a;
+}
+
+.document-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.document-button {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e9f2f4;
+    color: #345464;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.document-button:hover {
+    background-color: #d5e9ec;
+}
+
+/* Lab Results Notification */
+
+.lab-notification {
+    background-color: #ddf3f3;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.lab-notification strong {
+    display: block;
+    color: #1596a4;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.lab-notification p {
+    color: #66838d;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* Bottom Navigation */
+
+.bottom-navigation {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #dcebef;
+    border-radius: 20px 20px 0 0;
+    padding: 12px 4px;
+    margin-top: 10px;
+}
+
+.nav-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    background: transparent;
+    color: #496b9a;
+    cursor: pointer;
+    flex: 1;
+}
+
+.nav-button span {
+    font-size: 20px;
+}
+
+.nav-button small {
+    font-size: 10px;
+}
+
+.nav-button.selected {
+    color: #1095a0;
+}
+
+.nav-button:hover {
+    color: #1095a0;
+}
+
+/* Responsive Design */
+
+/* Small mobile screens */
+@media (max-width: 360px) {
+
+    .app-container {
+        padding: 12px;
+    }
+
+    .document-buttons {
+        gap: 5px;
+    }
+
+    .document-button {
+        font-size: 9px;
+    }
+
+    .history-card {
+        padding: 10px;
+    }
+
+}
+
+/* Larger screens */
+@media (min-width: 600px) {
+
+    .app-container {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        border-radius: 16px;
+        box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+    }
+
+}
+
+/* Weather Card */
+
+.weather-card {
+    background-color: #eaf5f6;
+    border-radius: 12px;
+    padding: 14px;
+    margin: 18px 0;
+}
+
+.weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.weather-header h2 {
+    font-size: 16px;
+    margin: 0;
+    color: #183b4a;
+}
+
+#weather-location {
+    font-size: 11px;
+    color: #718596;
+}
+
+#weather-content p {
+    font-size: 12px;
+    color: #526d79;
+}
+
+#weather-button {
+    background-color: #1095a0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#weather-status {
+    font-size: 11px;
+    color: #718596;
+}
+
+.weather-credit {
+    display: block;
+    margin-top: 10px;
+    font-size: 10px;
+    color: #718596;
+}
+
+.weather-credit a {
+    color: #1095a0;
+}
+/* Lab Results View */
+.lab-results-view {
+    padding: 16px 0;
+}
+
+.lab-description {
+    color: #71838a;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.lab-result-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f8f9;
+    border: 1px solid #e2ebed;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.lab-result-card p {
+    margin: 6px 0;
+    color: #71838a;
+    font-size: 13px;
+}
+
+.lab-result-card small {
+    color: #84949a;
+    font-size: 11px;
+}
+
+.result-status {
+    background: #e1f5e9;
+    color: #21834b;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+/* Medical Document Preview */
+.document-preview {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.document-preview[hidden] {
+    display: none;
+}
+
+.preview-content {
+    background: white;
+    width: 100%;
+    max-width: 360px;
+    padding: 24px;
+    border-radius: 16px;
+    color: #183b4a;
+}
+
+.close-preview {
+    display: block;
+    margin-left: auto;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.preview-subtitle {
+    color: #71838a;
+    font-size: 13px;
+}
+
+.preview-content hr {
+    border: none;
+    border-top: 1px solid #e2ebed;
+    margin: 16px 0;
+}
+
+.preview-content p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.preview-content small {
+    color: #84949a;
+}
+/* Visit History View */
+#visit-history-view {
+    padding: 16px 0;
+}
+
+#visit-history-view > p {
+    color: #71838a;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#visit-history-view .lab-result-card {
+    margin-bottom: 14px;
+}
+/* Prescriptions View */
+#prescriptions-view {
+    padding: 16px 0;
+}
+
+#prescriptions-view > p {
+    color: #71838a;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#prescriptions-view .lab-result-card {
+    margin-bottom: 14px;
+}
+/* Medical Reports View */
+#medical-reports-view {
+    padding: 16px 0;
+}
+
+#medical-reports-view > p {
+    color: #71838a;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#medical-reports-view .lab-result-card {
+    margin-bottom: 14px;
+}
